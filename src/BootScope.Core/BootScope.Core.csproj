@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>BootScope.Core</RootNamespace>
+    <AssemblyName>BootScope.Core</AssemblyName>
+    <Version>0.1.2</Version>
+    <Description>BootScope core: boot performance event parsing and analysis</Description>
+  </PropertyGroup>
+</Project>
